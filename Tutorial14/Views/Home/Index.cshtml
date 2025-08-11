@@ -1,0 +1,30 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+
+<div class="row">
+    <div class="col-md-4">
+        <h2>Register</h2>
+        <p>
+            When this button is clicked then a member's information will be inserted into the database.
+        </p>
+        <p>@Html.ActionLink("New membership", "Insert", "Home", new { area = "" }, new { @class = "btn btn-primary" })</p>
+    </div>
+    <div class="col-md-4">
+        <h2>Update</h2>
+        <p>
+            When this button is clicked then a member's existing informmation in the database will be replaced.
+        </p>
+        <p>@Html.ActionLink("Update membership", "Update", "Home", new { area = "" }, new { @class = "btn btn-warning" })</p>
+    </div>
+    <div class="col-md-4">
+        <h2>Delete</h2>
+        <p>
+            When this button is clicked then a member's data from the database will be deleted.
+        </p>
+        <p>@Html.ActionLink("Terminate membership", "Delete", "Home", new { area = "" }, new { @class = "btn btn-danger" })</p>
+    </div>
+</div>
+
+<p>@ViewBag.Message</p>
